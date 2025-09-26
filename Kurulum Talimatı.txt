@@ -1,0 +1,16 @@
+Blog V3 Scripti Kurulum Talimatı:
+
+
+1) Teslim aldığınız dosyaları yükleyin.
+
+2) Veritabanı oluşturun.
+
+3) admin > include > baglan.php dosyasına girin, ardından istenilen yerlere web site adresinizi ve 
+
+oluşturduğunuz veritabanı bilgilerinizi giriniz.
+
+4) Artık tek yapmanız gereken web sitenize giriş yapmak olacak.
+
+
+
+Hayırlı Olsun :)
